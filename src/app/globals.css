@@ -17,3 +17,6 @@
 @keyframes scroll-line-x{0%{left:-100%}60%,100%{left:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}[data-reveal]{opacity:1;transform:none}}
 .admin{width:min(1140px,94%);margin:48px auto;color:#1d2922;font-family:var(--sans)}.admin h1,.admin h2{color:var(--deep)}.admin .card{padding:22px;background:#fff;border:1px solid var(--line)}.admin table{width:100%;border-collapse:collapse;background:#fff;font-size:13px}.admin td,.admin th{padding:13px;border-bottom:1px solid var(--line);text-align:left}.admin th{background:#edf0e9;color:var(--forest);font-weight:700}.admin .btn{margin:4px 0}.admin .grid4{margin:20px 0}.admin input,.admin select,.admin textarea{border:1px solid #cfd8ce;background:white;padding:11px;color:var(--ink)}
+.editorial-product .product-title-row p{max-height:6.4em;overflow:hidden;transition:max-height .35s ease}
+.editorial-product:focus-within .product-title-row p{max-height:1000px}
+@media(hover:hover) and (pointer:fine){.editorial-product:hover .product-title-row p{max-height:1000px}}
