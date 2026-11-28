@@ -1,6 +1,6 @@
 'use client';
 
-import { SyntheticEvent, useState } from 'react';
+import { SyntheticEvent, useEffect, useState } from 'react';
 
 type Props = {
   src?: string | null;
@@ -12,6 +12,10 @@ type Props = {
 
 export default function PublicImage({ src, fallback, alt, className, loading = 'lazy' }: Props) {
   const [current, setCurrent] = useState(src || fallback);
+
+  useEffect(() => {
+    setCurrent(src || fallback);
+  }, [src, fallback]);
 
   function useFallback(event: SyntheticEvent<HTMLImageElement>) {
     event.currentTarget.onerror = null;
